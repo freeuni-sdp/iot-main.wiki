@@ -59,7 +59,7 @@ http://freeuni-sdp-todo.herokuapp.com/webapi/todos/{YOUR COPIED ID HERE}
 
 ![Api example server mock](api-example-server-mock.png)
 
-ამისათვის დააჭირეთ თულბარში Inspector-ს. მარჯვნივ ზემოთ ჩანს URL რომელსაც ტესტ მოკი უსმენს. ამ URL-ს შეგიძლიათ მიმართოთ სატესტო პროგრამებიდან ან ტქვენი ბრაუზერიდან. ქვემოთ ჩანს ყველა შესრულებული რევესტის და რესპონსების პროტოკოლი.
+ამისათვის დააჭირეთ თულბარში Inspector-ს. მარჯვნივ ზემოთ ჩანს URL რომელსაც ტესტ მოკი უსმენს. ამ URL-ს შეგიძლიათ მიმართოთ სატესტო პროგრამებიდან ან ტქვენი ბრაუზერიდან. ქვემოთ ჩანს ყველა შესრულებული რექვესტის და რესპონსების პროტოკოლი.
 
 ## Maven
 რათქმაუნდა მიკროსერვისის პროექტის შესაქმნელად შეგიძლიათ გამოიყენოთ სტანდარტული ტემპლეიტი, მაგრამ საიმარტივისათვის გირჩევთ აიღოთ და გადააკეთოთ [todo-core](https://github.com/freeuni-sdp/todo-core) -პროექტი.  (Bot კლიენტის შესაქმნელად შესაბამისად [todo-clinet](https://github.com/freeuni-sdp/todo-client)).
@@ -77,17 +77,17 @@ http://freeuni-sdp-todo.herokuapp.com/webapi/todos/{YOUR COPIED ID HERE}
 ```
 * [Jetty](http://eclipse.org/jetty/) ძალზე მსუბუქი ვებ სერვერი - მტავარი უპირატესობა ტესტირებადობა
 ```xml
-			<groupId>org.mortbay.jetty</groupId>
+			<groupId>org.eclipse.jetty</groupId>
 			<artifactId>jetty-runner</artifactId>
-		        <version>7.5.4.v20111024</version>
+			<version>9.3.9.M1</version>
 			<destFileName>jetty-runner.jar</destFileName>
 ```
 * [Azure table storage](https://msdn.microsoft.com/en-us/library/azure/dd179423.aspx) მონაცემების შეანხვა ხდება Azure მიკროსერვისის საშუალებით.
 ```xml
 		<dependency>
-			<groupId>com.microsoft.windowsazure.storage</groupId>
-			<artifactId>microsoft-windowsazure-storage-sdk</artifactId>
-			<version>1.1.0</version>
+			<groupId>com.microsoft.azure</groupId>
+			<artifactId>azure-storage</artifactId>
+			<version>4.2.0</version>
 		</dependency>
 ```
 ### რა უნდა შეცვალოთ გადაკოპირებულ პროექტში?
