@@ -1,4 +1,4 @@
-**მნიშვნელოვანია!** ამ გვერდის გაცნობამდე წაიკითხეთ [[Technology]], [[Reference Implementation]]
+**მნიშვნელოვანია!** ამ გვერდის გაცნობამდე წაიკითხეთ [[Technology]], [[Reference Implementation]], [[Simulator]]
 
 ## პროექტის მიმდინარეობა
 
