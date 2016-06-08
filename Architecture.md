@@ -42,6 +42,7 @@
 |    room-climate-regulator |   |
 |    sprinkler-switch |   |
 |    room-thermometer |   |
+|    heating-switch   | http://docs.iotheatingswitch.apiary.io/ |
 
 ### API-ების ურიერთგამოძახება
 | Microservice |   Uses API            |
