@@ -21,6 +21,7 @@
 | **bath-humidity-sensor**        | |
 | **heating-switch**              | |
 | **sprinkler-scheduler**         | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-sprinkler-scheduler.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-sprinkler-scheduler) |
+| **weather**         | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-weather?branch=master)](https://travis-ci.org/freeuni-sdp/iot-weather) |
 | **camera-object-recognizer**    | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-camera-object-recognizer.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-camera-object-recognizer) |
 | **sprinkler**                   | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-sprinkler.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-sprinkler) |
 | **sprinkler-switch**            | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-sprinkler-switch.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-sprinkler-switch) |
