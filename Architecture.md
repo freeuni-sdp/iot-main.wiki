@@ -40,7 +40,7 @@
 |  API         | ApiAry  URI                       |
 | ------------ | --------------------------------- |
 |    room-climate-regulator |   |
-|    sprinkler-switch |   |
+|    sprinkler-switch | http://docs.sprinklerswitch.apiary.io/  |
 |    room-thermometer |   |
 |    heating-switch   | http://docs.iotheatingswitch.apiary.io/ |
 |    sprinkler-scheduler | http://docs.sprinklerscheduler.apiary.io |
