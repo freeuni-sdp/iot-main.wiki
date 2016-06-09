@@ -5,7 +5,7 @@
 | **room-thermometer**            | |
 | **bath-humidity-sensor**        | |
 | **heating-switch**              | |
-| **sprinkler-scheduler**         | |
+| **sprinkler-scheduler**         | https://github.com/freeuni-sdp/iot-sprinkler-scheduler |
 
 ## CI-Status
 
@@ -23,4 +23,4 @@
 | **room-thermometer**            | |
 | **bath-humidity-sensor**        | |
 | **heating-switch**              | |
-| **sprinkler-scheduler**         | |
+| **sprinkler-scheduler**         | https://dashboard.heroku.com/apps/iot-sprinkler-scheduler |
