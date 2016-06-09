@@ -2,6 +2,7 @@
 
 | Microservice  App |   URL     |
 | ------------ | ---------------- |
+| **room-climate-regulator**      | https://github.com/freeuni-sdp/iot-room-climate-regulator |
 | **room-thermometer**            | |
 | **bath-humidity-sensor**        | |
 | **heating-switch**              | |
@@ -12,6 +13,7 @@
 
 | Microservice  App |   Badge     |
 | ------------ | ---------------- |
+| **room-climate-regulator**      | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-room-climate-regulator.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-room-climate-regulator) |
 | **room-thermometer**            | |
 | **bath-humidity-sensor**        | |
 | **heating-switch**              | |
@@ -22,6 +24,7 @@
 
 | Microservice  App |   URL     |
 | ------------ | ---------------- |
+| **room-climate-regulator**      | https://iot-room-climate-regulator.herokuapp.com/ |
 | **room-thermometer**            | |
 | **bath-humidity-sensor**        | |
 | **heating-switch**              | |
