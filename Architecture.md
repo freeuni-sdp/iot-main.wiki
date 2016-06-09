@@ -45,6 +45,7 @@
 |    heating-switch   | http://docs.iotheatingswitch.apiary.io/ |
 |    sprinkler-scheduler | http://docs.sprinklerscheduler.apiary.io |
 |    weather | http://docs.iotweather.apiary.io/ |
+|    soil-moisture-sensor | http://docs.sdp2.apiary.io/ |
 
 ### API-ების ურიერთგამოძახება
 | Microservice |   Uses API            |
@@ -53,7 +54,6 @@
 | **sprinkler-switch**       | soil-moisture-sensor, camera-object-recognizer, |
 | **room-thermometer**       | tbl-thermometer  |
 | **sprinkler-scheduler**       | weather, sprinkler |
-
 
 | App          |   UI             | Uses API            |
 | ------------ | ---------------- | ------------------- |
