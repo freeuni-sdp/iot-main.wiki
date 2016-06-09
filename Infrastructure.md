@@ -23,4 +23,4 @@
 | **room-thermometer**            | |
 | **bath-humidity-sensor**        | |
 | **heating-switch**              | |
-| **sprinkler-scheduler**         | https://dashboard.heroku.com/apps/iot-sprinkler-scheduler |
+| **sprinkler-scheduler**         | https://iot-sprinkler-scheduler.herokuapp.com/ |
