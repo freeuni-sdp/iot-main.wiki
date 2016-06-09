@@ -10,6 +10,7 @@
 | **camera-object-recognizer**    | https://github.com/freeuni-sdp/iot-camera-object-recognizer |
 | **sprinkler**                   | https://github.com/freeuni-sdp/iot-sprinkler |
 | **weather**                     | https://github.com/freeuni-sdp/iot-weather |
+| **sprinkler-switch**            | https://github.com/freeuni-sdp/iot-sprinkler-switch |
 
 ## CI-Status
 
@@ -22,6 +23,7 @@
 | **sprinkler-scheduler**         | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-sprinkler-scheduler.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-sprinkler-scheduler) |
 | **camera-object-recognizer**    | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-camera-object-recognizer.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-camera-object-recognizer) |
 | **sprinkler**                   | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-sprinkler.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-sprinkler) |
+| **sprinkler-switch**            | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-sprinkler-switch.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-sprinkler-switch) |
 
 ## Deployment
 
@@ -34,3 +36,4 @@
 | **sprinkler-scheduler**         | https://iot-sprinkler-scheduler.herokuapp.com/ |
 | **camera-object-recognizer**    | https://iot-camera-object-recognizer.herokuapp.com/ |
 | **sprinkler**                   | https://iot-sprinkler.herokuapp.com/ |
+| **sprinkler-switch**            | https://sprinkler-switch.herokuapp.com/ | 
