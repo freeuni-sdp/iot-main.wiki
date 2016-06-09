@@ -39,7 +39,7 @@
 ### API-ები
 |  API         | ApiAry  URI                       |
 | ------------ | --------------------------------- |
-|    room-climate-regulator |   |
+|    room-climate-regulator | http://docs.iotroomclimateregulator.apiary.io/ |
 |    sprinkler-switch | http://docs.sprinklerswitch.apiary.io/  |
 |    room-thermometer |   |
 |    heating-switch   | http://docs.iotheatingswitch.apiary.io/ |
@@ -51,7 +51,7 @@
 ### API-ების ურიერთგამოძახება
 | Microservice |   Uses API            |
 | ------------ |   ------------------- |
-| **room-climate-regulator** | room-thermometer,   |
+| **room-climate-regulator** | room-thermometer, heating-switch, air-conditioning-switch, human-at-home  |
 | **sprinkler-switch**       | soil-moisture-sensor, camera-object-recognizer, |
 | **room-thermometer**       | tbl-thermometer  |
 | **sprinkler-scheduler**       | weather, sprinkler |
