@@ -46,6 +46,7 @@
 |    sprinkler-scheduler | http://docs.sprinklerscheduler.apiary.io |
 |    weather | http://docs.iotweather.apiary.io/ |
 |    soil-moisture-sensor | http://docs.sdp2.apiary.io/ |
+|    iot-camera-object-recognizer |http://docs.iotcameraobjectrecognizer.apiary.io/ |
 
 ### API-ების ურიერთგამოძახება
 | Microservice |   Uses API            |
