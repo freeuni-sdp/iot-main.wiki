@@ -7,6 +7,7 @@
 | **heating-switch**              | |
 | **sprinkler-scheduler**         | https://github.com/freeuni-sdp/iot-sprinkler-scheduler |
 | **camera-object-recognizer**    | https://github.com/freeuni-sdp/iot-camera-object-recognizer |
+| **sprinkler**                   | https://github.com/freeuni-sdp/iot-sprinkler |
 
 ## CI-Status
 
@@ -17,6 +18,7 @@
 | **heating-switch**              | |
 | **sprinkler-scheduler**         | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-sprinkler-scheduler.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-sprinkler-scheduler) |
 | **camera-object-recognizer**    | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-camera-object-recognizer.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-camera-object-recognizer) |
+| **sprinkler**                   | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-sprinkler.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-sprinkler) |
 
 ## Deployment
 
@@ -27,3 +29,4 @@
 | **heating-switch**              | |
 | **sprinkler-scheduler**         | https://iot-sprinkler-scheduler.herokuapp.com/ |
 | **camera-object-recognizer**    | https://iot-camera-object-recognizer.herokuapp.com/ |
+| **sprinkler**                   | https://iot-sprinkler.herokuapp.com/ |
