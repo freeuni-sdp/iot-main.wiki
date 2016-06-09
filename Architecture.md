@@ -43,6 +43,7 @@
 |    sprinkler-switch |   |
 |    room-thermometer |   |
 |    heating-switch   | http://docs.iotheatingswitch.apiary.io/ |
+|    sprinkler-scheduler | http://docs.sprinklerscheduler.apiary.io |
 
 ### API-ების ურიერთგამოძახება
 | Microservice |   Uses API            |
@@ -50,6 +51,7 @@
 | **room-climate-regulator** | room-thermometer,   |
 | **sprinkler-switch**       | soil-moisture-sensor, camera-object-recognizer, |
 | **room-thermometer**       | tbl-thermometer  |
+| **sprinkler-scheduler**       | weather, sprinkler |
 
 
 | App          |   UI             | Uses API            |
