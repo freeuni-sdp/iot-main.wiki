@@ -9,6 +9,7 @@
 | **sprinkler-scheduler**         | https://github.com/freeuni-sdp/iot-sprinkler-scheduler |
 | **camera-object-recognizer**    | https://github.com/freeuni-sdp/iot-camera-object-recognizer |
 | **sprinkler**                   | https://github.com/freeuni-sdp/iot-sprinkler |
+| **weather**                     | https://github.com/freeuni-sdp/iot-weather |
 
 ## CI-Status
 
