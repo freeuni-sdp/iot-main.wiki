@@ -32,6 +32,7 @@
 | ------------ | ---------------- |
 | **room-climate-regulator**      | https://iot-room-climate-regulator.herokuapp.com/ |
 | **room-thermometer**            | |
+| **weather**            | |
 | **bath-humidity-sensor**        | |
 | **heating-switch**              | |
 | **sprinkler-scheduler**         | https://iot-sprinkler-scheduler.herokuapp.com/ |
