@@ -14,7 +14,7 @@
 | **room-thermometer**            | |
 | **bath-humidity-sensor**        | |
 | **heating-switch**              | |
-| **sprinkler-scheduler**         |https://travis-ci.org/freeuni-sdp/iot-sprinkler-scheduler.svg?branch=master|
+| **sprinkler-scheduler**         | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-sprinkler-scheduler.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-sprinkler-scheduler) |
 
 ## Deployment
 
