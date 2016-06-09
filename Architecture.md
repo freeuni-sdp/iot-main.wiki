@@ -47,6 +47,7 @@
 |    weather | http://docs.iotweather.apiary.io/ |
 |    soil-moisture-sensor | http://docs.sdp2.apiary.io/ |
 |    iot-camera-object-recognizer |http://docs.iotcameraobjectrecognizer.apiary.io/ |
+|    air-conditioning-switch | http://docs.airconditioningswitch.apiary.io/ |
 
 ### API-ების ურიერთგამოძახება
 | Microservice |   Uses API            |
