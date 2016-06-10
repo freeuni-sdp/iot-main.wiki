@@ -11,7 +11,7 @@
 | **sprinkler**                   | https://github.com/freeuni-sdp/iot-sprinkler |
 | **weather**                     | https://github.com/freeuni-sdp/iot-weather |
 | **sprinkler-switch**            | https://github.com/freeuni-sdp/iot-sprinkler-switch |
-
+| **air-conditioning-switch**     | https://github.com/freeuni-sdp/iot-air-conditioning-switch |
 ## CI-Status
 
 | Microservice  App |   Badge     |
