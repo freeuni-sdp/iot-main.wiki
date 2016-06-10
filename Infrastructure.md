@@ -37,5 +37,5 @@
 | **sprinkler-scheduler**         | https://iot-sprinkler-scheduler.herokuapp.com/ |
 | **camera-object-recognizer**    | https://iot-camera-object-recognizer.herokuapp.com/ |
 | **sprinkler**                   | https://iot-sprinkler.herokuapp.com/ |
-| **sprinkler-switch**            | https://sprinkler-switch.herokuapp.com/ | 
+| **sprinkler-switch**            | https://iot-sprinkler-switch.herokuapp.com/ | 
 | **weather**                     | https://iot-weather.herokuapp.com/ | 
