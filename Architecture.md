@@ -48,6 +48,7 @@
 |    soil-moisture-sensor | http://docs.sdp2.apiary.io/ |
 |    iot-camera-object-recognizer |http://docs.iotcameraobjectrecognizer.apiary.io/ |
 |    air-conditioning-switch | http://docs.airconditioningswitch.apiary.io/ |
+|    sprinkler | http://docs.iotsprinkler.apiary.io/# |
 
 ### API-ების ურიერთგამოძახება
 | Microservice |   Uses API            |
