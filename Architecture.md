@@ -57,6 +57,7 @@
 | **sprinkler-switch**       | soil-moisture-sensor, camera-object-recognizer, |
 | **room-thermometer**       | tbl-thermometer  |
 | **sprinkler-scheduler**       | weather, sprinkler |
+| **sprinkler**              | sprinkler-switch |
 
 | App          |   UI             | Uses API            |
 | ------------ | ---------------- | ------------------- |
