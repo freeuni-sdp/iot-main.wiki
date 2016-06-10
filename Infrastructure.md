@@ -3,7 +3,7 @@
 | Microservice  App |   URL     |
 | ------------ | ---------------- |
 | **room-climate-regulator**      | https://github.com/freeuni-sdp/iot-room-climate-regulator |
-| **room-thermometer**            | |
+| **room-thermometer**            | https://github.com/freeuni-sdp/iot-room-thermometer |
 | **bath-humidity-sensor**        | |
 | **heating-switch**              | |
 | **sprinkler-scheduler**         | https://github.com/freeuni-sdp/iot-sprinkler-scheduler |
@@ -17,7 +17,7 @@
 | Microservice  App |   Badge     |
 | ------------ | ---------------- |
 | **room-climate-regulator**      | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-room-climate-regulator.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-room-climate-regulator) |
-| **room-thermometer**            | |
+| **room-thermometer**            | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-room-thermometer.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-room-thermometer) |
 | **bath-humidity-sensor**        | |
 | **heating-switch**              | |
 | **sprinkler-scheduler**         | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-sprinkler-scheduler.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-sprinkler-scheduler) |
@@ -31,7 +31,7 @@
 | Microservice  App |   URL     |
 | ------------ | ---------------- |
 | **room-climate-regulator**      | https://iot-room-climate-regulator.herokuapp.com/ |
-| **room-thermometer**            | |
+| **room-thermometer**            | https://room-thermometer.herokuapp.com/ |
 | **weather**            | |
 | **bath-humidity-sensor**        | |
 | **heating-switch**              | |
