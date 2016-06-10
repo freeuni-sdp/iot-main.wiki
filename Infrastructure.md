@@ -31,7 +31,7 @@
 | Microservice  App |   URL     |
 | ------------ | ---------------- |
 | **room-climate-regulator**      | https://iot-room-climate-regulator.herokuapp.com/ |
-| **room-thermometer**            | https://room-thermometer.herokuapp.com/ |
+| **room-thermometer**            | https://iot-room-thermometer.herokuapp.com/ |
 | **bath-humidity-sensor**        | |
 | **heating-switch**              | |
 | **sprinkler-scheduler**         | https://iot-sprinkler-scheduler.herokuapp.com/ |
