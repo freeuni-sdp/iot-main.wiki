@@ -41,7 +41,7 @@
 | ------------ | --------------------------------- |
 |    room-climate-regulator | http://docs.iotroomclimateregulator.apiary.io/ |
 |    sprinkler-switch | http://docs.sprinklerswitch.apiary.io/  |
-|    room-thermometer |   |
+|    room-thermometer | http://docs.iotroomthermometer.apiary.io/  |
 |    heating-switch   | http://docs.iotheatingswitch.apiary.io/ |
 |    sprinkler-scheduler | http://docs.sprinklerscheduler.apiary.io |
 |    weather | http://docs.iotweather.apiary.io/ |
