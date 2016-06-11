@@ -7,6 +7,7 @@
 | **room-thermometer**            | https://github.com/freeuni-sdp/iot-room-thermometer |
 | **bath-humidity-sensor**        | https://github.com/freeuni-sdp/iot-bath-humidity-sensor |
 | **heating-switch**              | https://github.com/freeuni-sdp/iot-heating-switch |
+| **iot-bath-vent-switch**        | https://github.com/freeuni-sdp/iot-bath-vent-switch |
 | **sprinkler-scheduler**         | https://github.com/freeuni-sdp/iot-sprinkler-scheduler |
 | **camera-object-recognizer**    | https://github.com/freeuni-sdp/iot-camera-object-recognizer |
 | **sprinkler**                   | https://github.com/freeuni-sdp/iot-sprinkler |
@@ -20,6 +21,7 @@
 | Microservice  App |   Badge     |
 | ------------ | ---------------- |
 | **room-climate-regulator**      | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-room-climate-regulator.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-room-climate-regulator) |
+| **iot-bath-vent-switch**      | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-bath-vent-switch.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-bath-vent-switch) |
 | **soil-moisture-sensor**      | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-soil-moisture-sensor.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-soil-moisture-sensor) |
 | **room-thermometer**            | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-room-thermometer.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-room-thermometer) |
 | **bath-humidity-sensor**        | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-bath-humidity-sensor.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-bath-humidity-sensor)|
@@ -42,6 +44,7 @@
 | **bath-humidity-sensor**        | https://iot-bath-humidity-sensor.herokuapp.com/ |
 | **soil-moisture-sensor**        | https://iot-soil-moisture-sensor.herokuapp.com/ |
 | **heating-switch**              | https://iot-heating-switch.herokuapp.com/ |
+| **iot-bath-vent-switch**        | https://iot-bath-vent-switch.herokuapp.com/ |
 | **sprinkler-scheduler**         | https://iot-sprinkler-scheduler.herokuapp.com/ |
 | **camera-object-recognizer**    | https://iot-camera-object-recognizer.herokuapp.com/ |
 | **sprinkler**                   | https://iot-sprinkler.herokuapp.com/ |
