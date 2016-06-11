@@ -50,6 +50,7 @@
 |    air-conditioning-switch | http://docs.airconditioningswitch.apiary.io/ |
 |    sprinkler | http://docs.iotsprinkler.apiary.io/# |
 |    bath-climate | http://docs.iotbathclimate.apiary.io/ |
+|    temperature-scheduler | http://docs.iottemperaturescheduler.apiary.io/ |
 
 
 ### API-ების ურიერთგამოძახება
@@ -61,6 +62,7 @@
 | **sprinkler-scheduler**       | weather, sprinkler |
 | **sprinkler**              | sprinkler-switch |
 | **bath-climate**           | iot-bath-vent-switch, iot-bath-light-sensor, iot-bath-humidity-sensor |
+| **temperature-scheduler**  | room-climate-regulator |
 
 | App          |   UI             | Uses API            |
 | ------------ | ---------------- | ------------------- |
