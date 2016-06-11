@@ -39,7 +39,7 @@
 | ------------ | ---------------- |
 | **room-climate-regulator**      | https://iot-room-climate-regulator.herokuapp.com/ |
 | **room-thermometer**            | https://iot-room-thermometer.herokuapp.com/ |
-| **bath-humidity-sensor**        | https://github.com/freeuni-sdp/iot-bath-humidity-sensor|
+| **bath-humidity-sensor**        | https://iot-bath-humidity-sensor.herokuapp.com/ |
 | **soil-moisture-sensor**        | https://iot-soil-moisture-sensor.herokuapp.com/ |
 | **heating-switch**              | https://iot-heating-switch.herokuapp.com/ |
 | **sprinkler-scheduler**         | https://iot-sprinkler-scheduler.herokuapp.com/ |
