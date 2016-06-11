@@ -50,6 +50,7 @@
 |    air-conditioning-switch | http://docs.airconditioningswitch.apiary.io/ |
 |    sprinkler | http://docs.iotsprinkler.apiary.io/# |
 |    bath-climate | http://docs.iotbathclimate.apiary.io/ |
+|    bath-light-sensor | http://docs.bathlightsensor.apiary.io/ |
 |    temperature-scheduler | http://docs.iottemperaturescheduler.apiary.io/ |
 
 
