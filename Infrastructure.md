@@ -14,6 +14,7 @@
 | **sprinkler-switch**            | https://github.com/freeuni-sdp/iot-sprinkler-switch |
 | **air-conditioning-switch**     | https://github.com/freeuni-sdp/iot-air-conditioning-switch |
 | **bath-climate**                | https://github.com/freeuni-sdp/iot-bath-climate |
+| **webui**                       | https://github.com/freeuni-sdp/iot-webui |
 ## CI-Status
 
 | Microservice  App |   Badge     |
@@ -29,6 +30,7 @@
 | **sprinkler**                   | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-sprinkler.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-sprinkler) |
 | **sprinkler-switch**            | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-sprinkler-switch.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-sprinkler-switch) |
 | **bath-climate**            | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-bath-climate.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-bath-climate) |
+| **webui**                       | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-webui.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-webui) |
 
 
 ## Deployment
@@ -46,3 +48,4 @@
 | **sprinkler-switch**            | https://iot-sprinkler-switch.herokuapp.com/ | 
 | **weather**                     | https://iot-weather.herokuapp.com/ | 
 | **bath-climate**                | https://bath-climate.herokuapp.com| 
+| **webui**                       | https://iot-webui.herokuapp.com| 
