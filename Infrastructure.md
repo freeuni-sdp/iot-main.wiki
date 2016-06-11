@@ -3,6 +3,7 @@
 | Microservice  App |   URL     |
 | ------------ | ---------------- |
 | **room-climate-regulator**      | https://github.com/freeuni-sdp/iot-room-climate-regulator |
+| **soil-moisture-sensor**      | https://github.com/freeuni-sdp/iot-soil-moisture-sensor |
 | **room-thermometer**            | https://github.com/freeuni-sdp/iot-room-thermometer |
 | **bath-humidity-sensor**        | https://github.com/freeuni-sdp/iot-bath-humidity-sensor |
 | **heating-switch**              | https://github.com/freeuni-sdp/iot-heating-switch |
@@ -18,6 +19,7 @@
 | Microservice  App |   Badge     |
 | ------------ | ---------------- |
 | **room-climate-regulator**      | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-room-climate-regulator.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-room-climate-regulator) |
+| **soil-moisture-sensor**      | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-soil-moisture-sensor.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-soil-moisture-sensor) |
 | **room-thermometer**            | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-room-thermometer.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-room-thermometer) |
 | **bath-humidity-sensor**        | |
 | **heating-switch**              | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-heating-switch.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-heating-switch) |
@@ -36,6 +38,7 @@
 | **room-climate-regulator**      | https://iot-room-climate-regulator.herokuapp.com/ |
 | **room-thermometer**            | https://iot-room-thermometer.herokuapp.com/ |
 | **bath-humidity-sensor**        | |
+| **soil-moisture-sensor**        | https://iot-soil-moisture-sensor.herokuapp.com/ |
 | **heating-switch**              | https://iot-heating-switch.herokuapp.com/ |
 | **sprinkler-scheduler**         | https://iot-sprinkler-scheduler.herokuapp.com/ |
 | **camera-object-recognizer**    | https://iot-camera-object-recognizer.herokuapp.com/ |
