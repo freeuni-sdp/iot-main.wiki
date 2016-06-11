@@ -4,7 +4,7 @@
 | ------------ | ---------------- |
 | **room-climate-regulator**      | https://github.com/freeuni-sdp/iot-room-climate-regulator |
 | **room-thermometer**            | https://github.com/freeuni-sdp/iot-room-thermometer |
-| **bath-humidity-sensor**        | |
+| **bath-humidity-sensor**        | https://github.com/freeuni-sdp/iot-bath-humidity-sensor |
 | **heating-switch**              | |
 | **sprinkler-scheduler**         | https://github.com/freeuni-sdp/iot-sprinkler-scheduler |
 | **camera-object-recognizer**    | https://github.com/freeuni-sdp/iot-camera-object-recognizer |
