@@ -51,4 +51,5 @@
 | **sprinkler-switch**            | https://iot-sprinkler-switch.herokuapp.com/ | 
 | **weather**                     | https://iot-weather.herokuapp.com/ | 
 | **bath-climate**                | https://bath-climate.herokuapp.com| 
+| **bath-light-sensor**           | https://iot-bath-light-sensor.herokuapp.com/|
 | **webui**                       | https://iot-webui.herokuapp.com| 
