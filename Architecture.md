@@ -60,6 +60,7 @@
 | **room-thermometer**       | tbl-thermometer  |
 | **sprinkler-scheduler**       | weather, sprinkler |
 | **sprinkler**              | sprinkler-switch |
+| **bath-climate**           | iot-bath-vent-switch, iot-bath-light-sensor, iot-bath-humidity-sensor |
 
 | App          |   UI             | Uses API            |
 | ------------ | ---------------- | ------------------- |
