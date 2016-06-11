@@ -12,6 +12,7 @@
 | **weather**                     | https://github.com/freeuni-sdp/iot-weather |
 | **sprinkler-switch**            | https://github.com/freeuni-sdp/iot-sprinkler-switch |
 | **air-conditioning-switch**     | https://github.com/freeuni-sdp/iot-air-conditioning-switch |
+| **bath-climate**                | https://github.com/freeuni-sdp/iot-bath-climate |
 ## CI-Status
 
 | Microservice  App |   Badge     |
