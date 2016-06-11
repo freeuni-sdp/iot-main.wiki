@@ -15,6 +15,7 @@
 | **sprinkler-switch**            | https://github.com/freeuni-sdp/iot-sprinkler-switch |
 | **air-conditioning-switch**     | https://github.com/freeuni-sdp/iot-air-conditioning-switch |
 | **bath-climate**                | https://github.com/freeuni-sdp/iot-bath-climate |
+| **bath-light-sensor**           | https://github.com/freeuni-sdp/iot-bath-light-sensor |
 | **webui**                       | https://github.com/freeuni-sdp/iot-webui |
 ## CI-Status
 
@@ -32,6 +33,7 @@
 | **sprinkler**                   | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-sprinkler.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-sprinkler) |
 | **sprinkler-switch**            | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-sprinkler-switch.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-sprinkler-switch) |
 | **bath-climate**            | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-bath-climate.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-bath-climate) |
+| **bath-light-sensor**           | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-bath-light-sensor.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-bath-light-sensor) |
 | **webui**                       | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-webui.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-webui) |
 | **iot-air-conditioning-switch**                       | [![Build Status](https://travis-ci.org/rakhdakh/rakhdakh-maven-ci.svg?branch=master)](https://travis-ci.org/rakhdakh/rakhdakh-maven-ci) |
 
