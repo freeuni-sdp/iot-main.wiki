@@ -20,7 +20,7 @@
 | **room-climate-regulator**      | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-room-climate-regulator.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-room-climate-regulator) |
 | **room-thermometer**            | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-room-thermometer.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-room-thermometer) |
 | **bath-humidity-sensor**        | |
-| **heating-switch**              | |
+| **heating-switch**              | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-heating-switch.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-heating-switch) |
 | **sprinkler-scheduler**         | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-sprinkler-scheduler.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-sprinkler-scheduler) |
 | **weather**         | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-weather.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-weather) |
 | **camera-object-recognizer**    | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-camera-object-recognizer.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-camera-object-recognizer) |
@@ -36,7 +36,7 @@
 | **room-climate-regulator**      | https://iot-room-climate-regulator.herokuapp.com/ |
 | **room-thermometer**            | https://iot-room-thermometer.herokuapp.com/ |
 | **bath-humidity-sensor**        | |
-| **heating-switch**              | |
+| **heating-switch**              | https://iot-heating-switch.herokuapp.com/ |
 | **sprinkler-scheduler**         | https://iot-sprinkler-scheduler.herokuapp.com/ |
 | **camera-object-recognizer**    | https://iot-camera-object-recognizer.herokuapp.com/ |
 | **sprinkler**                   | https://iot-sprinkler.herokuapp.com/ |
