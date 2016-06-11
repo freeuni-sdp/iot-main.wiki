@@ -49,6 +49,8 @@
 |    iot-camera-object-recognizer |http://docs.iotcameraobjectrecognizer.apiary.io/ |
 |    air-conditioning-switch | http://docs.airconditioningswitch.apiary.io/ |
 |    sprinkler | http://docs.iotsprinkler.apiary.io/# |
+|    bath-climate | http://docs.iotbathclimate.apiary.io/ |
+
 
 ### API-ების ურიერთგამოძახება
 | Microservice |   Uses API            |
