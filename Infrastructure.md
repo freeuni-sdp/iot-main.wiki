@@ -33,7 +33,7 @@
 | **sprinkler-switch**            | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-sprinkler-switch.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-sprinkler-switch) |
 | **bath-climate**            | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-bath-climate.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-bath-climate) |
 | **webui**                       | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-webui.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-webui) |
-
+| **iot-air-conditioning-switch**                       | [![Build Status](https://travis-ci.org/rakhdakh/rakhdakh-maven-ci.svg?branch=master)](https://travis-ci.org/rakhdakh/rakhdakh-maven-ci) |
 
 ## Deployment
 
