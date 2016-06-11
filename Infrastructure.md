@@ -22,7 +22,7 @@
 | **room-climate-regulator**      | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-room-climate-regulator.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-room-climate-regulator) |
 | **soil-moisture-sensor**      | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-soil-moisture-sensor.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-soil-moisture-sensor) |
 | **room-thermometer**            | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-room-thermometer.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-room-thermometer) |
-| **bath-humidity-sensor**        | |
+| **bath-humidity-sensor**        | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-bath-humidity-sensor.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-bath-humidity-sensor)|
 | **heating-switch**              | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-heating-switch.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-heating-switch) |
 | **sprinkler-scheduler**         | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-sprinkler-scheduler.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-sprinkler-scheduler) |
 | **weather**         | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-weather.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-weather) |
@@ -39,7 +39,7 @@
 | ------------ | ---------------- |
 | **room-climate-regulator**      | https://iot-room-climate-regulator.herokuapp.com/ |
 | **room-thermometer**            | https://iot-room-thermometer.herokuapp.com/ |
-| **bath-humidity-sensor**        | |
+| **bath-humidity-sensor**        | https://github.com/freeuni-sdp/iot-bath-humidity-sensor|
 | **soil-moisture-sensor**        | https://iot-soil-moisture-sensor.herokuapp.com/ |
 | **heating-switch**              | https://iot-heating-switch.herokuapp.com/ |
 | **sprinkler-scheduler**         | https://iot-sprinkler-scheduler.herokuapp.com/ |
