@@ -26,6 +26,8 @@
 | **camera-object-recognizer**    | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-camera-object-recognizer.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-camera-object-recognizer) |
 | **sprinkler**                   | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-sprinkler.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-sprinkler) |
 | **sprinkler-switch**            | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-sprinkler-switch.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-sprinkler-switch) |
+| **bath-climate**            | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-bath-climate.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-bath-climate) |
+
 
 ## Deployment
 
