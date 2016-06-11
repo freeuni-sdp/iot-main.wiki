@@ -42,3 +42,4 @@
 | **sprinkler**                   | https://iot-sprinkler.herokuapp.com/ |
 | **sprinkler-switch**            | https://iot-sprinkler-switch.herokuapp.com/ | 
 | **weather**                     | https://iot-weather.herokuapp.com/ | 
+| **bath-climate**                | https://bath-climate.herokuapp.com| 
