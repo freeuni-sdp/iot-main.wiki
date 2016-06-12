@@ -55,3 +55,4 @@
 | **bath-climate**                | https://bath-climate.herokuapp.com| 
 | **bath-light-sensor**           | https://iot-bath-light-sensor.herokuapp.com/|
 | **webui**                       | https://iot-webui.herokuapp.com| 
+| **iot-air-conditioning-switch**                       | https://iot-air-conditioning-switch.herokuapp.com/| 
