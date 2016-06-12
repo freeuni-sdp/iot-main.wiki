@@ -17,6 +17,7 @@
 | **bath-climate**                | https://github.com/freeuni-sdp/iot-bath-climate |
 | **bath-light-sensor**           | https://github.com/freeuni-sdp/iot-bath-light-sensor |
 | **webui**                       | https://github.com/freeuni-sdp/iot-webui |
+| **iot-router**                       | https://github.com/freeuni-sdp/iot-router |
 ## CI-Status
 
 | Microservice  App |   Badge     |
@@ -36,6 +37,7 @@
 | **bath-light-sensor**           | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-bath-light-sensor.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-bath-light-sensor) |
 | **webui**                       | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-webui.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-webui) |
 | **iot-air-conditioning-switch**                       | [![Build Status](https://travis-ci.org/rakhdakh/rakhdakh-maven-ci.svg?branch=master)](https://travis-ci.org/rakhdakh/rakhdakh-maven-ci) |
+| **iot-router**                       | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-router.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-router) |
 
 ## Deployment
 
@@ -56,3 +58,4 @@
 | **bath-light-sensor**           | https://iot-bath-light-sensor.herokuapp.com/|
 | **webui**                       | https://iot-webui.herokuapp.com| 
 | **iot-air-conditioning-switch**                       | https://iot-air-conditioning-switch.herokuapp.com/| 
+| **iot-router**                       | https://iot-router.herokuapp.com/| 
