@@ -18,6 +18,8 @@
 | **bath-light-sensor**           | https://github.com/freeuni-sdp/iot-bath-light-sensor |
 | **webui**                       | https://github.com/freeuni-sdp/iot-webui |
 | **iot-router**                       | https://github.com/freeuni-sdp/iot-router |
+| **iot-chat-bot**                       | https://github.com/freeuni-sdp/iot-chat-bot |
+
 ## CI-Status
 
 | Microservice  App |   Badge     |
@@ -38,6 +40,7 @@
 | **webui**                       | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-webui.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-webui) |
 | **iot-air-conditioning-switch**                       | [![Build Status](https://travis-ci.org/rakhdakh/rakhdakh-maven-ci.svg?branch=master)](https://travis-ci.org/rakhdakh/rakhdakh-maven-ci) |
 | **iot-router**                       | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-router.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-router) |
+| **iot-chat-bot**                       | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-chat-bot.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-chat-bot) |
 
 ## Deployment
 
