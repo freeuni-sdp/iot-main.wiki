@@ -53,6 +53,8 @@
 |    bath-climate | http://docs.iotbathclimate.apiary.io/ |
 |    bath-light-sensor | http://docs.bathlightsensor.apiary.io/ |
 |    temperature-scheduler | http://docs.iottemperaturescheduler.apiary.io/ |
+|    iot-router | http://docs.iotrouter.apiary.io/ |
+
 
 
 ### API-ების ურიერთგამოძახება
