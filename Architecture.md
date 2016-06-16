@@ -61,10 +61,10 @@
 | Microservice |   Uses API            |
 | ------------ |   ------------------- |
 | **room-climate-regulator** | room-thermometer, heating-switch, air-conditioning-switch, human-at-home  |
-| **sprinkler-switch**       | soil-moisture-sensor, camera-object-recognizer, |
+| **sprinkler-switch**       |  |
 | **room-thermometer**       | tbl-thermometer  |
 | **sprinkler-scheduler**       | weather, sprinkler |
-| **sprinkler**              | sprinkler-switch |
+| **sprinkler**              | sprinkler-switch, soil-moisture-sensor, camera-object-recognizer |
 | **bath-climate**           | iot-bath-vent-switch, iot-bath-light-sensor, iot-bath-humidity-sensor |
 | **temperature-scheduler**  | room-climate-regulator |
 
