@@ -19,6 +19,7 @@
 | **webui**                       | https://github.com/freeuni-sdp/iot-webui |
 | **iot-router**                       | https://github.com/freeuni-sdp/iot-router |
 | **iot-chat-bot**                       | https://github.com/freeuni-sdp/iot-chat-bot |
+|**house-registry**               | https://github.com/freeuni-sdp/iot-house-registry |
 
 ## CI-Status
 
@@ -41,6 +42,7 @@
 | **iot-air-conditioning-switch**                       | [![Build Status](https://travis-ci.org/rakhdakh/rakhdakh-maven-ci.svg?branch=master)](https://travis-ci.org/rakhdakh/rakhdakh-maven-ci) |
 | **iot-router**                       | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-router.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-router) |
 | **iot-chat-bot**                       | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-chat-bot.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-chat-bot) |
+| **house-registry** | [![Build Status](https://travis-ci.org/freeuni-sdp/iot-house-registry.svg?branch=master)](https://travis-ci.org/freeuni-sdp/iot-house-registry) |
 
 ## Deployment
 
@@ -62,3 +64,4 @@
 | **webui**                       | https://iot-webui.herokuapp.com| 
 | **iot-air-conditioning-switch**                       | https://iot-air-conditioning-switch.herokuapp.com/| 
 | **iot-router**                       | https://iot-router.herokuapp.com/| 
+| **house-registry**              | https://iot-house-registry.herokuapp.com |
