@@ -54,6 +54,7 @@
 |    bath-light-sensor | http://docs.bathlightsensor.apiary.io/ |
 |    temperature-scheduler | http://docs.iottemperaturescheduler.apiary.io/ |
 |    iot-router | http://docs.iotrouter.apiary.io/ |
+| house-registry | http://docs.iothouseregistry.apiary.io/ |
 
 
 
@@ -67,6 +68,7 @@
 | **sprinkler**              | sprinkler-switch, soil-moisture-sensor, camera-object-recognizer |
 | **bath-climate**           | iot-bath-vent-switch, iot-bath-light-sensor, iot-bath-humidity-sensor |
 | **temperature-scheduler**  | room-climate-regulator |
+| **house-registry** | tbl-iothouseregistry |
 
 | App          |   UI             | Uses API            |
 | ------------ | ---------------- | ------------------- |
